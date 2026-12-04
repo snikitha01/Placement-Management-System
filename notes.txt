@@ -2,3 +2,4 @@ Meeting Notes:
 - Finalize eligibility criteria before drive begins.
 - Coordinate with T&P cell.
 Admin Policy: All offers must be confirmed within 48 hours.
+Release v1.1.0 Patch: Added automated offer letter verification.
