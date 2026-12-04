@@ -3,4 +3,3 @@ Student ID: STU101-2026
 Company ID: CMP201
 Status: Technical Round 1 Scheduled
 Interview Rounds: Aptitude (Cleared), Technical Round 1, HR Round
-Eligibility Rule: Minimum CGPA 2.0 (INCORRECT RULE)
