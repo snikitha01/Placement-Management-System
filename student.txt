@@ -3,4 +3,4 @@ Name: Aarav Sharma
 Department: Computer Science and Engineering
 CGPA: 8.6
 Skills: Python, Git, SQL
-Eligibility Status: Eligible
+Eligibility Status: Shortlisted by TechNova HR (Min CGPA 7.5)
