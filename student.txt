@@ -1,6 +1,6 @@
-Student ID: STU101
+Student ID: STU101-2026
 Name: Aarav Sharma
-Department: Computer Science
+Department: Computer Science and Engineering
 CGPA: 8.6
 Skills: Python, Git, SQL
 Eligibility Status: Eligible
