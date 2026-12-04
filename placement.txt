@@ -1,4 +1,5 @@
 Application ID: APP301
-Student ID: STU101
+Student ID: STU101-2026
 Company ID: CMP201
-Status: Draft
+Status: Technical Round 1 Scheduled
+Interview Rounds: Aptitude (Cleared), Technical Round 1, HR Round
