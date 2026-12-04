@@ -1,0 +1,5 @@
+Student ID: STU101
+Name: Aarav Sharma
+Department: Computer Science
+CGPA: 8.6
+Eligibility Status: Pending Verification
