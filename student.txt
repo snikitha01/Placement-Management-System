@@ -3,4 +3,6 @@ Name: Aarav Sharma
 Department: Computer Science and Engineering
 CGPA: 8.6
 Skills: Python, Git, SQL
-Eligibility Status: Eligible
+Eligibility Status: Approved by Student Cell (CGPA >= 8.0)
+Resume Status: Verified
+Preferred Role: Software Engineer
