@@ -1,0 +1,4 @@
+Company ID: CMP201
+Company Name: TechNova Solutions
+Role: Software Development Engineer
+Minimum CGPA: 7.5
