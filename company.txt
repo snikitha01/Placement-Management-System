@@ -2,3 +2,6 @@ Company ID: CMP201
 Company Name: TechNova Solutions
 Role: Software Development Engineer
 Minimum CGPA: 7.5
+CTC Package: 14 LPA
+Eligible Branches: CSE, ISE, ECE
+Drive Date: 2026-12-15
