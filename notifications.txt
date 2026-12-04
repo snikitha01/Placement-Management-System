@@ -1,0 +1,1 @@
+Notification Service: Email and SMS alerts enabled for shortlist updates.
