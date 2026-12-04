@@ -1,1 +1,2 @@
 Report Module: Department-wise placement stats
+Report Module: CTC distribution metrics
